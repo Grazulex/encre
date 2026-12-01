@@ -33,7 +33,7 @@
     "@tiptap/suggestion": "^3.30.2",
     "@tiptap/vue-3": "^3.30.2",
     "better-sqlite3": "^13.0.3",
-    "happy-dom": "^20.11.6",
+    "happy-dom": "^21.0.4",
     "jszip": "^3.10.1",
     "marked": "^18.0.10",
     "pagedjs": "^0.4.3",
